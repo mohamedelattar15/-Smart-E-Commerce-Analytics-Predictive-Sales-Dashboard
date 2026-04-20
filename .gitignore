@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+
+# Power BI / Large Files
+# Note: The .pbix file is ~194MB, which exceeds GitHub's 100MB limit.
+# It is excluded to avoid push errors.
+*.pbix
+
+# Excel/Data (Optional: remove if you want to push your data)
+# *.xlsx
+# *.csv
+
+# OS
+.DS_Store
+Thumbs.db
